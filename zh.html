@@ -1,3 +1,38 @@
+ChatGPT Plus
+
+
+
+
+粘贴的文本 (1)(11).txt
+文档
+
+粘贴的文本 (2)(1).txt
+文档
+我的简历英文版和中文版我刚更新完英文版，你来帮我跟新一下中文版。
+
+我会按英文版作为最新基准，把中文版的内容、顺序和措辞同步过去，同时尽量保留原来的 HTML/CSS 结构和资源路径。
+
+我已经看到了两个 HTML：英文版是最新基准，中文版现在主要差在 section 顺序、少量措辞，以及 “UESNIX” 拼写错误。我会直接生成一个可替换的新版中文 HTML。
+
+已思考 1m 26s
+已按最新英文版同步更新中文版 HTML，并保留原来的页面结构、样式、图片路径和中英文切换逻辑。主要改了：
+
+中文版 section 顺序同步英文版：代表论文提前到教育经历之前。
+
+修正 UESNIX 为 USENIX Security 2027。
+
+微调部分中文措辞，让它更像正式学术主页中文简历。
+
+保留原有 CSS、头像、微信二维码、GitHub、Google Scholar 等链接结构。
+
+新版文件在这里：
+下载更新后的中文版 zh_updated.html
+
+我参考的是你上传的英文版和中文版文件。
+
+ 
+
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -426,7 +461,7 @@
             <h2>个人简介</h2>
             <p>
                 我目前是布里斯托大学网络安全专业硕士研究生，本科毕业于谢菲尔德大学计算机科学专业。
-                我当前的研究聚焦于 LLM-based agent 系统中的长期记忆，尤其关注记忆如何在多轮交互中被存储、检索和使用，以及它如何随着时间推移影响智能体的推理与决策。
+                我的当前研究聚焦于 LLM-based agent 系统中的长期记忆，尤其关注记忆如何在多轮交互中被存储、检索和使用，以及它如何随着时间推移影响智能体的推理与决策。
             </p>
             <p>
                 我尤其关注将记忆理解为一种结构化且不断演化的知识组件，其中记忆、检索和推理之间的交互会影响 LLM-based agent 的整体行为。
@@ -468,70 +503,6 @@
         </section>
 
         <section>
-            <h2>教育经历</h2>
-        
-            <div class="edu-item">
-                <div class="edu-header">
-                    <div>
-                        <div class="edu-title">网络安全硕士</div>
-                        <div class="edu-school">
-                            <img class="edu-logo" src="bristol_logo.png" alt="University of Bristol logo">
-                            <span>布里斯托大学</span>
-                        </div>
-                        <ul>
-                            <li>预计获得 First-Class Honours / Distinction。</li>
-                        </ul>
-                    </div>
-                    <div class="edu-date">2025.09 – 2026.08</div>
-                </div>
-            </div>
-        
-            <div class="edu-item">
-                <div class="edu-header">
-                    <div>
-                        <div class="edu-title">计算机科学本科</div>
-                        <div class="edu-school">
-                            <img class="edu-logo" src="sheffield_logo.png" alt="University of Sheffield logo">
-                            <span>谢菲尔德大学</span>
-                        </div>
-                        <ul>
-                            <li>Upper Second-Class Honours。</li>
-                            <li>方向：人工智能与机器学习。</li>
-                            <li>核心课程：深度学习、计算机视觉、自然语言处理。</li>
-                        </ul>
-                    </div>
-                    <div class="edu-date">2024 毕业</div>
-                </div>
-            </div>
-        </section>
-
-        <section>
-            <h2>研究经历</h2>
-
-            <div class="exp-item">
-                <div class="exp-title">LLM Agent 长期记忆安全</div>
-                <div class="meta">进行中研究项目 - 准备投稿 UESNIX SECURITY 2027</div>
-                <ul>
-                    <li>研究 LLM-based agent 长期记忆系统中的安全风险，包括记忆投毒、检索操控和跨轮传播。</li>
-                    <li>提出基于生命周期的防御框架，覆盖记忆写入、检索、验证、推理和反馈循环。</li>
-                    <li>基于 MEXTRA 和 AgentPoison 等智能体基准设计实验，用于评估恶意记忆对长期行为的影响。</li>
-                    <li>开发模块化防御组件，用于记忆验证、一致性检查和更安全的记忆检索。</li>
-                </ul>
-            </div>
-
-            <div class="exp-item">
-                <div class="exp-title">神经网络记忆机制探索</div>
-                <div class="meta">2024</div>
-                <ul>
-                    <li>研究 RNN 中的记忆机制，重点关注梯度和吸引子对长期记忆的影响。</li>
-                    <li>设计短期复现、长期关联和吸引子模拟任务。</li>
-                    <li>提出 Euler Sine Analysis 方法，用于可视化 seq2seq 模型中的吸引子动态。</li>
-                    <li>分析吸引盆和 loss-gradient 模式，以解释长依赖建模中的困难。</li>
-                </ul>
-            </div>
-        </section>
-
-        <section>
             <h2>代表论文</h2>
 
             <div class="pub-item">
@@ -556,6 +527,70 @@
                 <div class="pub-title">Game Theory Methods for Pursuit-Evasion Problems</div>
                 <div class="pub-authors"><strong>Yi Li</strong>, et al.</div>
                 <div class="pub-venue">Journal of Physics: Conference Series, vol. 2402, 012024, 2022. DOI: 10.1088/1742-6596/2402/1/012024</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>教育经历</h2>
+
+            <div class="edu-item">
+                <div class="edu-header">
+                    <div>
+                        <div class="edu-title">网络安全硕士</div>
+                        <div class="edu-school">
+                            <img class="edu-logo" src="bristol_logo.png" alt="University of Bristol logo">
+                            <span>布里斯托大学</span>
+                        </div>
+                        <ul>
+                            <li>预计达到 First-Class / Distinction 水平。</li>
+                        </ul>
+                    </div>
+                    <div class="edu-date">2025.09 – 2026.08</div>
+                </div>
+            </div>
+
+            <div class="edu-item">
+                <div class="edu-header">
+                    <div>
+                        <div class="edu-title">计算机科学本科</div>
+                        <div class="edu-school">
+                            <img class="edu-logo" src="sheffield_logo.png" alt="University of Sheffield logo">
+                            <span>谢菲尔德大学</span>
+                        </div>
+                        <ul>
+                            <li>Upper Second-Class Honours。</li>
+                            <li>方向：人工智能与机器学习。</li>
+                            <li>核心课程：深度学习、计算机视觉、自然语言处理。</li>
+                        </ul>
+                    </div>
+                    <div class="edu-date">2024 毕业</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>研究经历</h2>
+
+            <div class="exp-item">
+                <div class="exp-title">LLM Agent 长期记忆安全</div>
+                <div class="meta">进行中研究项目 - 准备投稿 USENIX Security 2027</div>
+                <ul>
+                    <li>研究 LLM-based agent 长期记忆系统中的安全风险，包括记忆投毒、检索操控和跨轮传播。</li>
+                    <li>提出基于生命周期的防御框架，覆盖记忆写入、检索、验证、推理和反馈循环。</li>
+                    <li>基于 MEXTRA 和 AgentPoison 等智能体基准设计实验，用于评估恶意记忆对长时程行为的影响。</li>
+                    <li>开发模块化防御组件，用于记忆验证、一致性检查和更安全的记忆检索。</li>
+                </ul>
+            </div>
+
+            <div class="exp-item">
+                <div class="exp-title">神经网络记忆机制探索</div>
+                <div class="meta">2024</div>
+                <ul>
+                    <li>研究 RNN 中的记忆机制，重点关注梯度和吸引子对长期记忆的影响。</li>
+                    <li>设计短期复现、长期关联和吸引子模拟任务。</li>
+                    <li>提出 Euler Sine Analysis 方法，用于可视化 seq2seq 模型中的吸引子动态。</li>
+                    <li>分析吸引盆和 loss-gradient 模式，以解释长依赖建模中的困难。</li>
+                </ul>
             </div>
         </section>
 
@@ -617,7 +652,7 @@
             <p>PADI Junior Open Water Diver — Level 1</p>
         </section>
 
-        <footer>
+<footer>
             © 2026 李乙. 最近更新：2026 年 4 月。
         </footer>
 
@@ -652,3 +687,5 @@
     </script>
 </body>
 </html>
+
+
