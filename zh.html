@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>李乙</title>
     <style>
@@ -12,11 +13,17 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-family: "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", "Arial Unicode MS", Arial, sans-serif;
             font-size: 16px;
             line-height: 1.65;
             color: #222;
             background: #ffffff;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        body, button, a, div, span, p, li, h1, h2, h3 {
+            font-family: "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", "Arial Unicode MS", Arial, sans-serif !important;
         }
 
         a {
@@ -344,31 +351,74 @@
             }
         }
 
+        @page {
+            size: A4;
+            margin: 12mm;
+        }
+
         @media print {
+            * {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            html, body {
+                width: 100%;
+                margin: 0;
+                padding: 0;
+            }
+
             body {
-                font-size: 12px;
+                font-size: 12.5px;
+                line-height: 1.55;
+                font-family: "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", "Arial Unicode MS", Arial, sans-serif !important;
             }
 
             .container {
                 max-width: none;
-                padding: 20px;
+                width: 100%;
+                padding: 0;
+            }
+
+            .lang-switch {
+                display: none !important;
+            }
+
+            .header {
+                margin-bottom: 22px;
+                gap: 24px;
             }
 
             .avatar {
-                width: 120px;
-                height: 120px;
+                width: 105px;
+                height: 105px;
             }
 
             .school-logo {
-                width: 140px;
+                width: 130px;
             }
 
             h1 {
-                font-size: 28px;
+                font-size: 27px;
             }
 
             h2 {
                 font-size: 18px;
+                margin-bottom: 10px;
+                padding-bottom: 4px;
+            }
+
+            section {
+                margin-bottom: 20px;
+                break-inside: avoid;
+            }
+
+            .pub-item, .exp-item, .edu-item, .news-item {
+                break-inside: avoid;
+            }
+
+            .links {
+                gap: 18px;
             }
 
             .modal {
