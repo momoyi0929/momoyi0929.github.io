@@ -12,9 +12,9 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Roboto, "Helvetica Neue", Arial, sans-serif;
             font-size: 16px;
-            line-height: 1.75;
+            line-height: 1.65;
             color: #222;
             background: #ffffff;
         }
@@ -283,7 +283,7 @@
             align-items: flex-start;
             gap: 20px;
         }
-        
+
         .edu-school {
             display: flex;
             align-items: center;
@@ -291,24 +291,24 @@
             margin-top: 6px;
             color: #444;
         }
-        
+
         .edu-logo {
             width: 24px;
             height: 24px;
             object-fit: contain;
         }
-        
+
         .edu-date {
             color: #777;
             font-weight: 500;
             white-space: nowrap;
         }
-        
+
         .edu-item {
             padding: 18px 0;
             border-bottom: 1px solid #eee;
         }
-        
+
         .edu-item:last-child {
             border-bottom: none;
         }
@@ -426,23 +426,21 @@
             <h2>个人简介</h2>
             <p>
                 我目前是布里斯托大学网络安全专业硕士研究生，本科毕业于谢菲尔德大学计算机科学专业。
-                我的学术训练曾受到谢菲尔德大学
+                我的学术训练曾在谢菲尔德大学受到
                 <a href="https://sheffield.ac.uk/cs/people/academic/anton-ragni" target="_blank" rel="noopener noreferrer">Dr Anton Ragni</a>
-                以及布里斯托大学
+                指导，并在布里斯托大学受到
                 <a href="https://wu-lichao.github.io/" target="_blank" rel="noopener noreferrer">Dr Lichao Wu</a>
                 和
                 <a href="https://lmx329.github.io/" target="_blank" rel="noopener noreferrer">Dr Mengxiang Liu</a>
-                的指导。
-                我的当前研究聚焦于基于大语言模型的智能体系统中的长期记忆，尤其关注记忆如何在多轮交互中被存储、检索和使用，以及它如何随着时间推移影响智能体的推理与决策。
+                指导。
+                我目前的研究聚焦于 LLM-based agent 系统中的长期记忆，尤其关注记忆如何在多轮交互中被存储、检索和使用，以及它如何随着时间推移影响推理与决策。
             </p>
             <p>
-                我尤其关注将记忆理解为一种结构化且不断演化的知识组件，其中记忆、检索和推理之间的交互会影响 LLM-based agent 的整体行为。
-                我的研究探索记忆生命周期机制及其对智能体系统可靠性和性能的影响。
+                我尤其关注将记忆理解为一种结构化且不断演化的知识组件，其中记忆、检索与推理之间的交互会影响 LLM-based agent 的整体行为。我的研究探索记忆生命周期机制及其对智能体系统可靠性和性能的影响。
             </p>
 
             <p>
-                我具有实体对齐、推荐系统、情感分析、计算机视觉以及基于大语言模型的智能服务方面的研究与工程经验。
-                在中国电信实习期间，我参与了面向客服场景的协同过滤推荐模型和基于大语言模型的推荐服务开发。
+                我具有实体对齐、推荐系统、情感分析、计算机视觉以及基于大语言模型的智能服务方面的研究与工程经验。在中国电信实习期间，我参与了面向客服场景的协同过滤推荐模型和基于大语言模型的推荐服务开发。
             </p>
 
             <div class="keywords">
@@ -480,7 +478,7 @@
             <div class="pub-item">
                 <div class="pub-title">A Survey of Trustworthy LLMs for Cybersecurity: An Auditable Closed-Loop Framework</div>
                 <div class="pub-authors"><strong>Yi Li</strong>, et al.</div>
-                <div class="pub-venue">手稿准备中，投稿至 ACM Computing Surveys 审稿中。</div>
+                <div class="pub-venue">手稿准备中，ACM Computing Surveys 审稿中</div>
             </div>
 
             <div class="pub-item">
@@ -514,7 +512,7 @@
                             <span>布里斯托大学</span>
                         </div>
                         <ul>
-                            <li>预计达到 First-Class / Distinction 水平。</li>
+                            <li>预计达到 First-Class / Distinction 水平</li>
                         </ul>
                     </div>
                     <div class="edu-date">2025.09 – 2026.08</div>
@@ -531,7 +529,7 @@
                         </div>
                         <ul>
                             <li>Upper Second-Class Honours。</li>
-                            <li>专业方向：人工智能与机器学习。</li>
+                            <li>方向：人工智能与机器学习。</li>
                             <li>核心课程：深度学习、计算机视觉、自然语言处理。</li>
                         </ul>
                     </div>
@@ -545,9 +543,9 @@
 
             <div class="exp-item">
                 <div class="exp-title">LLM Agent 长期记忆安全</div>
-                <div class="meta">进行中研究项目 - 准备投稿 USENIX Security 2027</div>
+                <div class="meta">进行中研究项目 - 准备投稿 USENIX SECURITY 2027</div>
                 <ul>
-                    <li>研究基于大语言模型的智能体长期记忆系统中的安全风险，包括记忆投毒、检索操控和跨轮传播。</li>
+                    <li>研究 LLM-based agent 长期记忆系统中的安全风险，包括记忆投毒、检索操控和跨轮传播。</li>
                     <li>提出基于生命周期的防御框架，覆盖记忆写入、检索、验证、推理和反馈循环。</li>
                     <li>基于 MEXTRA 和 AgentPoison 等智能体基准设计实验，用于评估恶意记忆对长时程行为的影响。</li>
                     <li>开发模块化防御组件，用于记忆验证、一致性检查和更安全的记忆检索。</li>
@@ -574,7 +572,7 @@
                 <div class="meta">中国电信，中国江苏省南京市 | 2024.06 – 2024.12</div>
                 <ul>
                     <li>基于用户行为数据，为客服平台构建协同过滤推荐模型。</li>
-                    <li>设计基于大语言模型的推荐服务，用于理解聊天记录上下文，并提升推荐相关性与用户满意度。</li>
+                    <li>设计基于大语言模型的推荐服务，用于理解聊天记录上下文，并提升推荐相关性和用户满意度。</li>
                     <li>分析大规模交互日志，识别用户行为模式并优化推荐准确率。</li>
                     <li>与跨职能团队协作，将推荐引擎集成到已有服务基础设施中。</li>
                 </ul>
@@ -624,7 +622,7 @@
             <p>PADI Junior Open Water Diver — Level 1</p>
         </section>
 
-<footer>
+        <footer>
             © 2026 李乙. 最近更新：2026 年 4 月。
         </footer>
 
@@ -634,7 +632,7 @@
         <div class="modal-content">
             <span class="close-modal" onclick="closeWechatModal(event)">&times;</span>
             <h3>微信</h3>
-            <img class="wechat-qr" src="wechat_qr.jpg" alt="WeChat QR Code">
+            <img class="wechat-qr" src="wechat_qr.jpg" alt="微信二维码">
             <p style="margin-top: 12px; color: #555;">扫码添加我的微信</p>
         </div>
     </div>
